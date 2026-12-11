@@ -4,7 +4,7 @@
 
 <a href="https://mcprush.com/to/page-finder-extractor-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/page-finder-extractor-mcp/card.svg" alt="Page Finder Extractor MCP server" /></a>
 
-Give it a company domain and name a page type. It finds that page on the company's own website and returns the URL, the method that found it, and a confidence for that method.
+Give it a company domain and name a page type. It finds that page on the company's own website and returns the URL, the method that found it, and a confidence for that method. Ask for `free_trial` or `demo_request` and the row also carries `sales_motion`.
 
 46 page types. Discovery vocabulary in 11 European languages. Optionally reads the page and returns structured fields.
 
